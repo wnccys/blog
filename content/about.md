@@ -23,6 +23,6 @@ I started to practice programming at ~12 years old with Ruby when later I joined
 
 - [**greed-client**](https://github.com/wnccys/greed-client) -> Decentralized game launcher with its own BitTorrent client.
 - [**asterisk**](https://github.com/wnccys/asterisk) -> Experimental strong-typed interpreted programming language.
-- [**c-http**](https://github.com/Gabriel-Spinola/http-server-in-c) -> Pure-C web framework.
+- [**c-http**](https://github.com/Gabriel-Spinola/http-server-in-c) -> C-lang submission to 2nd Rinha de Backend competition. A pure-c web framework.
 - [**gleam-http**](https://github.com/wnccys/gleam-http) -> Gleam-lang submission to 3rd Rinha De Backend competition.
-- [**axel/woody**](https://github.com/FromScratchR/woody) -> Rootless container runtime/management CLI tool.
+- [**axel/woody**](https://github.com/FromScratchR/woody) -> Study subject; a rootless container runtime/management CLI tool.
